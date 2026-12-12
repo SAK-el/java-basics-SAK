@@ -1,8 +1,9 @@
 public class Main {
     public static void main(String[] args) {
-        String name = "Almas";
-        int age = 20;
-        System.out.println("My name is "+name+". I'm "+age);
+        int a = 5/2;
+        double b = 5.0/2;
+        System.out.println(a);
+        System.out.println(b);
+        System.out.println(a == b);
     }
 }
-
