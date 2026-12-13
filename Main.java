@@ -1,12 +1,12 @@
 public class Main {
     public static void main(String[] args) {
-        int age = 25;
-        if (age > 25) {
-            System.out.println("Старый");
-        } else if (age >= 18) {
-            System.out.println("Молодой");
+        int grade = 25;
+        if (grade > 30) {
+            System.out.println("A");
+        } else if (grade > 20) {
+            System.out.println("B");
         } else {
-            System.out.println("Малец");
+            System.out.println("C");
         }
 
     }
