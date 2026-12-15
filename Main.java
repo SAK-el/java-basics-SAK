@@ -2,15 +2,15 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
        Scanner scanner = new Scanner(System.in);
+       int sum =0;
        while (true) {
-           System.out.println("Введите текст");
-           String input = scanner.nextLine();
-
-           if(input.equals("стоп")) {
+           System.out.println("Введите число");
+           int i = scanner.nextInt();
+           if (i==0) {
                break;
            }
-           System.out.println("Вы ввели: "+ input);
+           sum = i + sum;
        }
-       System.out.println("Программа завершена");
+       System.out.println("Сумма:" +sum);
     }
 }
