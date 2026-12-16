@@ -1,16 +1,13 @@
 import java.util.Scanner;
+
 public class Main {
     public static void main(String[] args) {
-       Scanner scanner = new Scanner(System.in);
-       int sum =0;
-       while (true) {
-           System.out.println("Введите число");
-           int i = scanner.nextInt();
-           if (i==0) {
-               break;
-           }
-           sum = i + sum;
-       }
-       System.out.println("Сумма:" +sum);
+        Scanner scanner = new Scanner(System.in);
+        int a = scanner.nextInt();
+        int b = scanner.nextInt();
+        System.out.println(sum(a, b));
+    }
+    public static int sum(int x, int y) {
+        return x+y;
     }
 }
