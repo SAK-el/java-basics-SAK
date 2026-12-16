@@ -2,12 +2,11 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
+        Scanner scanner = new Scanner (System.in);
         int a = scanner.nextInt();
-        int b = scanner.nextInt();
-        System.out.println(sum(a, b));
+        System.out.println(isEven(a));
     }
-    public static int sum(int x, int y) {
-        return x+y;
+    public static boolean isEven(int n) {
+        return n % 2 == 0;
     }
 }
