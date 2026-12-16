@@ -3,10 +3,10 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner (System.in);
-        int a = scanner.nextInt();
-        System.out.println(isEven(a));
-    }
-    public static boolean isEven(int n) {
-        return n % 2 == 0;
+        String input = scanner.nextLine();
+        String[] parts = input.split(" ");
+        System.out.println(parts[0]);
+        System.out.println(parts[1]);
+        System.out.println(parts[2]);
     }
 }
